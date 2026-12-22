@@ -1,3 +1,5 @@
+<img src="https://maribsanitation.wordpress.com/wp-content/uploads/2026/11/marib-al-madina-logo-header.png?w=150" width="106" alt="شعار مأرب المدينة M–M–A" />
+
 # مأرب المدينة | MARIB AL MADINA
 
 خدمات الصرف الصحي ومكافحة الحشرات والآفات في **الشارقة ودبي ورأس الخيمة**. ينتقل فريقنا إلى موقع العميل في المنازل والمنشآت، بعد تأكيد نطاق الخدمة والموعد.
@@ -33,6 +35,12 @@
 - [نموذج طلب خدمة الصرف الصحي](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form)
 - [نموذج مكافحة الحشرات](https://maribsanitation.wordpress.com/اتصل-بنا/#pest-request) · [طلب فحص النمل الأبيض](https://maribsanitation.wordpress.com/اتصل-بنا/#termite-request)
 - [الموقع الرسمي ودليل الخدمات](https://maribsanitation.wordpress.com/) · [جميع روابط مأرب المدينة](https://maribalmadinah.link/)
+
+## صورة من دليل الخدمة
+
+<img src="https://maribsanitation.wordpress.com/wp-content/uploads/2026/12/marib-villa-septic-tank-pumping-home.webp" width="420" alt="صورة توضيحية لسيارة شفط مياه الصرف قرب فيلا" />
+
+*صورة توضيحية لخدمة شفط مياه الصرف.*
 
 ## حساباتنا الرسمية
 
