@@ -2,11 +2,13 @@
 
 خدمات الصرف الصحي ومكافحة الحشرات والآفات في **الشارقة ودبي ورأس الخيمة**. ينتقل فريقنا إلى موقع العميل في المنازل والمنشآت، بعد تأكيد نطاق الخدمة والموعد.
 
+**[طلب خدمة من الموقع الرسمي](https://maribsanitation.wordpress.com/اتصل-بنا/) · [تواصل عبر واتساب](https://wa.me/971526480547)**
+
 ## اختر الخدمات حسب الإمارة
 
-- **الشارقة:** [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/sharjah-drainage-services/) · [مكافحة الحشرات والآفات](https://maribsanitation.wordpress.com/pest-control-sharjah/)
-- **دبي:** [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/dubai-drainage-services/) · [مكافحة الحشرات والآفات](https://maribsanitation.wordpress.com/pest-control-dubai/)
-- **رأس الخيمة:** [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/ras-al-khaimah-drainage-services/) · [مكافحة الحشرات والآفات](https://maribsanitation.wordpress.com/pest-control-ras-al-khaimah/)
+- **الشارقة:** [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/sharjah-drainage-services/) · [مكافحة الحشرات والآفات](https://maribsanitation.wordpress.com/pest-control-sharjah/) · [دليل الشارقة على GitHub](https://github.com/marabelmadennhsanitation/sharjah-services)
+- **دبي:** [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/dubai-drainage-services/) · [مكافحة الحشرات والآفات](https://maribsanitation.wordpress.com/pest-control-dubai/) · [دليل دبي على GitHub](https://github.com/marabelmadennhsanitation/dubai-services)
+- **رأس الخيمة:** [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/ras-al-khaimah-drainage-services/) · [مكافحة الحشرات والآفات](https://maribsanitation.wordpress.com/pest-control-ras-al-khaimah/) · [دليل رأس الخيمة على GitHub](https://github.com/marabelmadennhsanitation/ras-al-khaimah-services)
 
 ## خدمات الصرف الصحي
 
