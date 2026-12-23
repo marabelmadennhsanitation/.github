@@ -1,0 +1,89 @@
+name: Website link check
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 6 * * 3'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/website-link-check.yml']
+permissions: {}
+concurrency:
+  group: website-link-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check public WordPress links in organization guides
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, re, time
+          from collections import defaultdict
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError
+          from urllib.parse import urldefrag, quote, urlsplit
+
+          org = 'marabelmadennhsanitation'
+          files = {
+              '.github': ['README.md', 'profile/README.md'],
+              'sharjah-services': ['README.md'],
+              'dubai-services': ['README.md'],
+              'ras-al-khaimah-services': ['README.md'],
+              'drainage-services': ['README.md', 'sharjah-sewer-odour-guide.md', 'dubai-sewage-pumping-enquiry.md', 'ras-al-khaimah-drain-unblocking-checklist.md'],
+              'pest-control-services': ['README.md', 'sharjah-pigeon-bird-deterrence.md', 'dubai-termite-inspection-guide.md', 'ras-al-khaimah-cockroach-kitchen-guide.md'],
+          }
+          headers = {'User-Agent': 'Marib-Al-Madina-Public-Link-Check/1.0'}
+          pattern = re.compile(r'https://maribsanitation\.wordpress\.com/[^\s)<>\]"\x27]*')
+          links = defaultdict(set)
+          source_errors = []
+          for repo, paths in files.items():
+              for path in paths:
+                  source = f'{repo}/{path}'
+                  raw = f'https://raw.githubusercontent.com/{org}/{repo}/main/{path}'
+                  try:
+                      with urlopen(Request(raw, headers=headers), timeout=15) as response:
+                          content = response.read(500000).decode('utf-8')
+                      for match in pattern.findall(content):
+                          target = urldefrag(match.rstrip('.,;'))[0]
+                          if urlsplit(target).hostname == 'maribsanitation.wordpress.com':
+                              links[quote(target, safe=':/%?=&+~!$*,;@')].add(source)
+                  except Exception as exc:
+                      source_errors.append(f'{source}: {type(exc).__name__}')
+
+          def check(url):
+              time.sleep(0.25)
+              try:
+                  with urlopen(Request(url, headers=headers), timeout=12) as response:
+                      return url, str(response.status), 'OK' if 200 <= response.status < 300 else 'REVIEW'
+              except HTTPError as exc:
+                  return url, str(exc.code), 'BROKEN' if exc.code in (404, 410) else 'REVIEW'
+              except Exception as exc:
+                  return url, type(exc).__name__, 'REVIEW'
+
+          selected = sorted(links)[:250]
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              rows = list(pool.map(check, selected))
+          problems = [(url, status, result) for url, status, result in rows if result != 'OK']
+          count = sum(result == 'OK' for _, _, result in rows)
+          summary = [f'## Website link check — {count}/{len(rows)} reachable',
+                     f'Source documents: {sum(map(len, files.values()))}; unique URLs: {len(links)}.',
+                     'Only HTTP 404/410 is marked BROKEN. Other errors require manual review. Fragments and external social sites are not tested.',
+                     '', '| Result | Status | URL | Sources |', '|---|---|---|---|']
+          for url, status, result in rows:
+              print(result, status, url)
+              if result != 'OK':
+                  summary.append(f'| {result} | {status} | {url} | {", ".join(sorted(links[url]))} |')
+          if not problems:
+              summary.append('| OK | — | No HTTP failures in checked URLs | — |')
+          for entry in source_errors:
+              summary.append(f'\nSource could not be read: {entry}')
+          if len(links) > len(selected):
+              summary.append('\nCheck incomplete: exceeded the 250-link safety limit.')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as report:
+              report.write('\n'.join(summary) + '\n')
+          if not rows or problems or source_errors or len(links) > len(selected):
+              raise SystemExit(1)
+          PY
