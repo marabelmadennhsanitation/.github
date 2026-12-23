@@ -1,4 +1,4 @@
-<img src="https://maribsanitation.wordpress.com/wp-content/uploads/2026/11/marib-al-madina-logo-header.png?w=150" width="106" alt="شعار مأرب المدينة M–M–A" />
+<img src="https://maribsanitation.wordpress.com/wp-content/uploads/2026/12/marib-al-madina-mma-icon-v2.png?w=150" width="106" alt="شعار مأرب المدينة M–M–A" />
 
 # مأرب المدينة | MARIB AL MADINA
 
