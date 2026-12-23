@@ -6,6 +6,11 @@
 
 **[طلب خدمة من الموقع الرسمي](https://maribsanitation.wordpress.com/اتصل-بنا/) · [تواصل عبر واتساب](https://wa.me/971526480547)**
 
+## المستودعات التخصصية للخدمات
+
+- [خدمات الصرف الصحي وتسليك المجاري وشفط البيارات](https://github.com/marabelmadennhsanitation/drainage-services) — تسع خدمات ودليل الإمارات الثلاث ومقالات الدعم.
+- [مكافحة الحشرات والآفات](https://github.com/marabelmadennhsanitation/pest-control-services) — الخدمات الرئيسية والفرعية حسب الآفة ونوع العقار وأدلة المناطق.
+
 ## اختر الخدمات حسب الإمارة
 
 - **الشارقة:** [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/sharjah-drainage-services/) · [مكافحة الحشرات والآفات](https://maribsanitation.wordpress.com/pest-control-sharjah/) · [دليل الشارقة على GitHub](https://github.com/marabelmadennhsanitation/sharjah-services)
