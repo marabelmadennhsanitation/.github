@@ -1,6 +1,12 @@
 name: Website link check
 on:
   workflow_dispatch:
+    inputs:
+      batch:
+        description: "Batch number (1-based) or auto"
+        required: false
+        default: "auto"
+        type: string
   schedule:
     - cron: '23 6 * * 3'
   push:
@@ -17,9 +23,12 @@ jobs:
     steps:
       - name: Check public WordPress links in organization guides
         shell: bash
+        env:
+          LINK_BATCH: ${{ inputs.batch || 'auto' }}
         run: |
           python3 - <<'PY'
           import os, re, time
+          from datetime import datetime, timezone
           from collections import defaultdict
           from concurrent.futures import ThreadPoolExecutor
           from urllib.request import Request, urlopen
@@ -29,9 +38,9 @@ jobs:
           org = 'marabelmadennhsanitation'
           files = {
               '.github': ['README.md', 'profile/README.md'],
-              'sharjah-services': ['README.md'],
-              'dubai-services': ['README.md'],
-              'ras-al-khaimah-services': ['README.md'],
+              'sharjah-services': ['README.md', 'AREA-DIRECTORY.md'],
+              'dubai-services': ['README.md', 'AREA-DIRECTORY.md'],
+              'ras-al-khaimah-services': ['README.md', 'AREA-DIRECTORY.md'],
               'drainage-services': ['README.md', 'sharjah-sewer-odour-guide.md', 'dubai-sewage-pumping-enquiry.md', 'ras-al-khaimah-drain-unblocking-checklist.md'],
               'pest-control-services': ['README.md', 'sharjah-pigeon-bird-deterrence.md', 'dubai-termite-inspection-guide.md', 'ras-al-khaimah-cockroach-kitchen-guide.md'],
           }
@@ -63,13 +72,20 @@ jobs:
               except Exception as exc:
                   return url, type(exc).__name__, 'REVIEW'
 
-          selected = sorted(links)[:250]
+          ordered = sorted(links)
+          batch_size = 250
+          batch_count = max(1, (len(ordered) + batch_size - 1) // batch_size)
+          requested = os.environ.get("LINK_BATCH", "auto")
+          batch = (datetime.now(timezone.utc).date().toordinal() // 7) % batch_count if requested == "auto" else int(requested) - 1
+          if not 0 <= batch < batch_count:
+              raise SystemExit(f"Invalid batch; choose 1 through {batch_count} or auto")
+          selected = ordered[batch * batch_size:(batch + 1) * batch_size]
           with ThreadPoolExecutor(max_workers=3) as pool:
               rows = list(pool.map(check, selected))
           problems = [(url, status, result) for url, status, result in rows if result != 'OK']
           count = sum(result == 'OK' for _, _, result in rows)
           summary = [f'## Website link check — {count}/{len(rows)} reachable',
-                     f'Source documents: {sum(map(len, files.values()))}; unique URLs: {len(links)}.',
+                     f'Source documents: {sum(map(len, files.values()))}; unique URLs: {len(links)}. Batch {batch+1}/{batch_count} (up to {batch_size} URLs).',
                      'Only HTTP 404/410 is marked BROKEN. Other errors require manual review. Fragments and external social sites are not tested.',
                      '', '| Result | Status | URL | Sources |', '|---|---|---|---|']
           for url, status, result in rows:
@@ -81,9 +97,9 @@ jobs:
           for entry in source_errors:
               summary.append(f'\nSource could not be read: {entry}')
           if len(links) > len(selected):
-              summary.append('\nCheck incomplete: exceeded the 250-link safety limit.')
+              summary.append('\nThis run covers a limited batch. Scheduled runs rotate weekly; manually select other batches to complete a snapshot.')
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as report:
               report.write('\n'.join(summary) + '\n')
-          if not rows or problems or source_errors or len(links) > len(selected):
+          if not rows or problems or source_errors:
               raise SystemExit(1)
           PY
