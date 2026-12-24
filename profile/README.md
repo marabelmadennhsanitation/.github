@@ -54,3 +54,19 @@
 ---
 
 **MARIB AL MADINA** provides on-site drainage and pest-control services in Sharjah, Dubai and Ras Al Khaimah, subject to service availability and appointment confirmation. [Visit our website](https://maribsanitation.wordpress.com/) or [send an enquiry on WhatsApp](https://wa.me/971526480547).
+
+
+## دليل سريع: متى تحتاج إلى معاينة؟ | Service checklist
+
+| الإمارة | المشكلة | دليل الخدمة |
+| --- | --- | --- |
+| الشارقة | بطء تصريف المياه وتراكم الرواسب | [تنظيف بالوعات المجاري](https://maribsanitation.wordpress.com/sharjah-drain-cleaning/) |
+| دبي | انسداد متكرر بسبب الدهون أو الرواسب | [تنظيف خطوط الصرف بالضغط المائي](https://maribsanitation.wordpress.com/dubai-hydro-jet-cleaning-service/) |
+| رأس الخيمة | روائح صرف متكررة | [معالجة روائح المجاري](https://maribsanitation.wordpress.com/ras-al-khaimah-sewer-odor/) |
+| الشارقة | أنفاق طينية أو أجنحة قرب الخشب | [فحص ومكافحة النمل الأبيض](https://maribsanitation.wordpress.com/termite-control-sharjah/) |
+| دبي | ظهور الصراصير في المطبخ | [مكافحة الصراصير](https://maribsanitation.wordpress.com/cockroach-control-dubai/) |
+| رأس الخيمة | آثار قضم أو نشاط قرب المخزن | [مكافحة القوارض](https://maribsanitation.wordpress.com/rodent-control-ras-al-khaimah/) |
+
+قبل طلب المعاينة: حدّد الإمارة والحي ونوع العقار وموقع المشكلة ووقت بدايتها؛ لا تخلط مواد التنظيف الكيميائية. تُحدّد المعالجة والموعد حسب نتائج التقييم والتوفر.
+
+[دليل الخدمة والحسابات الرسمية](https://maribalmadinah.link/) · [واتساب](https://wa.me/971526480547).
