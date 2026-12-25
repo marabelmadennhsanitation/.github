@@ -6,6 +6,22 @@
 
 **[طلب خدمة من الموقع الرسمي](https://maribsanitation.wordpress.com/اتصل-بنا/) · [تواصل عبر واتساب](https://wa.me/971526480547)**
 
+## ابدأ من منطقتك ومشكلتك | Quick navigation
+
+اختر الإمارة ثم نوع الدليل. تتضمن الأدلة 24 حالة شائعة (ثماني حالات لكل إمارة) مع خطوات آمنة ومعلومات تساعد في تحديد الخدمة المناسبة قبل المعاينة.
+
+| الإمارة / Emirate | اختر الخدمة حسب المشكلة | المناطق ومقالات الدعم |
+|---|---|---|
+| الشارقة / Sharjah | [دليل اختيار الخدمة](https://github.com/marabelmadennhsanitation/sharjah-services#اختيار-الخدمة-حسب-المشكلة-في-الشارقة--find-the-right-guide) | [المناطق](https://github.com/marabelmadennhsanitation/sharjah-services/blob/main/AREA-DIRECTORY.md) · [المقالات](https://github.com/marabelmadennhsanitation/sharjah-services/blob/main/SUPPORT-ARTICLES.md) |
+| دبي / Dubai | [دليل اختيار الخدمة](https://github.com/marabelmadennhsanitation/dubai-services#اختيار-الخدمة-حسب-المشكلة-في-دبي--find-the-right-guide) | [المناطق](https://github.com/marabelmadennhsanitation/dubai-services/blob/main/AREA-DIRECTORY.md) · [المقالات](https://github.com/marabelmadennhsanitation/dubai-services/blob/main/SUPPORT-ARTICLES.md) |
+| رأس الخيمة / Ras Al Khaimah | [دليل اختيار الخدمة](https://github.com/marabelmadennhsanitation/ras-al-khaimah-services#ابدأ-من-المشكلة-التي-تواجهك--find-the-right-guide) | [المناطق](https://github.com/marabelmadennhsanitation/ras-al-khaimah-services/blob/main/AREA-DIRECTORY.md) · [المقالات](https://github.com/marabelmadennhsanitation/ras-al-khaimah-services/blob/main/SUPPORT-ARTICLES.md) |
+
+**English website:** [Home](https://maribsanitation.wordpress.com/en/) · [Sharjah areas](https://maribsanitation.wordpress.com/en/sharjah-service-areas/) · [Dubai areas](https://maribsanitation.wordpress.com/en/dubai-service-areas/) · [Ras Al Khaimah areas](https://maribsanitation.wordpress.com/en/ras-al-khaimah-service-areas/) · [Contact](https://maribsanitation.wordpress.com/en/contact/).
+
+**للمؤسسات ومديري المرافق:** استخدم [نموذج طلب المعاينة](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form) مع تحديد الإمارة ونوع العقار ونطاق المشكلة. لا تنشر بيانات العملاء في Issues.
+
+
+
 ## المستودعات التخصصية للخدمات
 
 - [خدمات الصرف الصحي وتسليك المجاري وشفط البيارات](https://github.com/marabelmadennhsanitation/drainage-services) — تسع خدمات ودليل الإمارات الثلاث ومقالات الدعم.
@@ -70,3 +86,12 @@
 قبل طلب المعاينة: حدّد الإمارة والحي ونوع العقار وموقع المشكلة ووقت بدايتها؛ لا تخلط مواد التنظيف الكيميائية. تُحدّد المعالجة والموعد حسب نتائج التقييم والتوفر.
 
 [دليل الخدمة والحسابات الرسمية](https://maribalmadinah.link/) · [واتساب](https://wa.me/971526480547).
+
+
+## روابط إضافية وموارد جودة الموقع | More official resources
+
+- [LinkedIn — ملف مأرب المدينة](https://www.linkedin.com/in/marab-elmadennh-5866ba358) · [Bluesky](https://bsky.app/profile/maribsanitation1.bsky.social) · [Gravatar — جميع الروابط](https://maribalmadinah.link/).
+- [Marib Page Audit](https://github.com/marabelmadennhsanitation/marib-page-audit) — أداة مفتوحة المصدر تساعد على مراجعة النصوص البديلة للصور والروابط وبيانات الصفحات محليًا. وهي مشروع تقني مستقل عن طلبات الخدمات.
+- [ملف Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/user/18898890/) — موارد لتحسين إمكانية الوصول وجودة صفحات الويب؛ لا يعني ذلك اعتماد خدمات الشركة من Mozilla.
+
+يرجى استخدام الموقع الرسمي أو واتساب للطلبات، وليس المستودعات العامة.
