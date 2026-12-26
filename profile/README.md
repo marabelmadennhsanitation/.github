@@ -2,13 +2,13 @@
 
 # مأرب المدينة | MARIB AL MADINA
 
-خدمات الصرف الصحي ومكافحة الحشرات والآفات في **الشارقة ودبي ورأس الخيمة**. ينتقل فريقنا إلى موقع العميل في المنازل والمنشآت، بعد تأكيد نطاق الخدمة والموعد.
+خدمات الصرف الصحي ومكافحة الحشرات والآفات في **الإمارات السبع**: الشارقة ودبي ورأس الخيمة وأبوظبي وعجمان وأم القيوين والفجيرة. ينتقل فريقنا إلى موقع العميل في المنازل والمنشآت، بعد تأكيد نطاق الخدمة والموعد.
 
 **[طلب خدمة من الموقع الرسمي](https://maribsanitation.wordpress.com/اتصل-بنا/) · [تواصل عبر واتساب](https://wa.me/971526480547)**
 
 ## ابدأ من منطقتك ومشكلتك | Quick navigation
 
-اختر الإمارة ثم نوع الدليل. تتضمن الأدلة 24 حالة شائعة (ثماني حالات لكل إمارة) مع خطوات آمنة ومعلومات تساعد في تحديد الخدمة المناسبة قبل المعاينة.
+اختر الإمارة ثم نوع الدليل. تتضمن مستودعات الشارقة ودبي ورأس الخيمة 24 حالة شائعة (ثماني حالات لكل إمارة) مع خطوات آمنة ومعلومات تساعد في تحديد الخدمة المناسبة قبل المعاينة.
 
 | الإمارة / Emirate | اختر الخدمة حسب المشكلة | المناطق ومقالات الدعم |
 |---|---|---|
@@ -21,6 +21,20 @@
 **للمؤسسات ومديري المرافق:** استخدم [نموذج طلب المعاينة](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form) مع تحديد الإمارة ونوع العقار ونطاق المشكلة. لا تنشر بيانات العملاء في Issues.
 
 
+
+## الموقع المكمل للإمارات الأربع | Regional companion site
+
+يظل [الموقع الأساسي](https://maribsanitation.wordpress.com/) مخصصًا للشارقة ودبي ورأس الخيمة. أطلقنا [الموقع المكمل](https://mustafahhvghmu-lmpoq.wordpress.com/) لأبوظبي وعجمان وأم القيوين والفجيرة، تحت العلامة نفسها، مع أدلة طلب المعاينة الأصلية لكل إمارة. تُؤكد التغطية والموعد والنطاق والموافقات المطلوبة قبل أي عمل.
+
+| الإمارة / Emirate | الدليل الإقليمي |
+|---|---|
+| أبوظبي / Abu Dhabi | [دليل خدمات أبوظبي](https://mustafahhvghmu-lmpoq.wordpress.com/abu-dhabi-services/) |
+| عجمان / Ajman | [دليل خدمات عجمان](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-services/) |
+| أم القيوين / Umm Al Quwain | [دليل خدمات أم القيوين](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-services/) |
+| الفجيرة / Fujairah | [دليل خدمات الفجيرة](https://mustafahhvghmu-lmpoq.wordpress.com/fujairah-services/) |
+
+- [دليل اختيار خدمات الصرف الصحي](https://mustafahhvghmu-lmpoq.wordpress.com/drainage-service-request-guide/)
+- [دليل تجهيز طلب مكافحة الآفات](https://mustafahhvghmu-lmpoq.wordpress.com/pest-control-inspection-guide/)
 
 ## المستودعات التخصصية للخدمات
 
@@ -69,7 +83,7 @@
 
 ---
 
-**MARIB AL MADINA** provides on-site drainage and pest-control services in Sharjah, Dubai and Ras Al Khaimah, subject to service availability and appointment confirmation. [Visit our website](https://maribsanitation.wordpress.com/) or [send an enquiry on WhatsApp](https://wa.me/971526480547).
+**MARIB AL MADINA** provides on-site drainage and pest-control services across the seven emirates of the UAE, subject to service availability and appointment confirmation. [Visit our website](https://maribsanitation.wordpress.com/) or [send an enquiry on WhatsApp](https://wa.me/971526480547).
 
 
 ## دليل سريع: متى تحتاج إلى معاينة؟ | Service checklist
