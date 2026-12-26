@@ -116,3 +116,20 @@
 
 - [Medium — مقالات مأرب المدينة](https://medium.com/@mustafahhvghmu) — أدلة توعوية عن الانسداد المتكرر وفحص خطوط الصرف، والوقاية من الصراصير ومكافحة الآفات.
 - [Reddit — مأرب المدينة](https://www.reddit.com/user/maribsanitation1/) — الملف الرسمي للمناقشات وإرشادات الخدمات.
+
+
+## دليل الخدمات التفصيلي للإمارات الأربع | Detailed regional service guides
+
+لعملاء أبوظبي وعجمان وأم القيوين والفجيرة، يبدأ الاختيار من [الفهرس الشامل للخدمات والمناطق والمقالات](https://mustafahhvghmu-lmpoq.wordpress.com/service-directory/). للمحتوى الإنجليزي المتخصص: [English service library](https://mustafahhvghmu-lmpoq.wordpress.com/en/).
+
+| الإمارة / Emirate | الصرف الصحي / Drainage | مكافحة الآفات / Pest inspection | المناطق / Areas | English guide |
+|---|---|---|---|---|
+| أبوظبي / Abu Dhabi | [الصرف](https://mustafahhvghmu-lmpoq.wordpress.com/abu-dhabi-drainage-services/) | [مكافحة الآفات](https://mustafahhvghmu-lmpoq.wordpress.com/abu-dhabi-pest-control-services/) | [المناطق](https://mustafahhvghmu-lmpoq.wordpress.com/abu-dhabi-areas-guide/) | [English](https://mustafahhvghmu-lmpoq.wordpress.com/en-abu-dhabi-services/) |
+| عجمان / Ajman | [الصرف](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-drainage-services/) | [مكافحة الآفات](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-pest-control-services/) | [المناطق](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-service-areas/) | [English](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-english-service-guide/) |
+| أم القيوين / Umm Al Quwain | [الصرف](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-drainage-services/) | [مكافحة الآفات](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-pest-control-services/) | [المناطق](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-service-areas/) | [English](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-english-services/) |
+| الفجيرة / Fujairah | [الصرف](https://mustafahhvghmu-lmpoq.wordpress.com/fujairah-drainage-services/) | [مكافحة الآفات](https://mustafahhvghmu-lmpoq.wordpress.com/fujairah-pest-control-services/) | [المناطق](https://mustafahhvghmu-lmpoq.wordpress.com/fujairah-areas-guide/) | [English](https://mustafahhvghmu-lmpoq.wordpress.com/fujairah-services-en/) |
+
+- [طلب خدمة ومتابعة المعاينة](https://mustafahhvghmu-lmpoq.wordpress.com/contact/) — أرسل نوع المشكلة والمنطقة ونوع العقار؛ تأكيد نطاق العمل والتوفر والموعد يسبق الزيارة.
+- [English drainage quotation checklist](https://mustafahhvghmu-lmpoq.wordpress.com/en/drainage-quotation-checklist/) and [pest inspection checklist](https://mustafahhvghmu-lmpoq.wordpress.com/en/pest-inspection-checklist/).
+
+يرجى عدم نشر أرقام العملاء أو صور ممتلكاتهم في GitHub Issues. The guides are informational; they do not replace a property-specific assessment or the necessary authorisations.
